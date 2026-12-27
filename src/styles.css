@@ -224,21 +224,37 @@ option {
 }
 
 .mainTop {
-    background-color: red;
+    background-color: #310070;
 
     height: 5%;
     width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color:white;
+
+    font-size: 50px;
+}
+
+#Nameplate {
+    padding-right: 5%;
+}
+
+#ChattingWith {
+    padding-left: 5%;
 }
 
 .mainBottom {
-    background-color: green;
+    background-color: #521b9b;
 
     height: 95%;
     width: 80%;
 }
 
 .sideBar {
-    background-color: blue;
+    background-color: #2e085f;
 
     width: 20%;
     height: 95%;
@@ -250,7 +266,7 @@ option {
 }
 
 .text-space {
-    background-color: black;
+    background-color: #d1aeff;
     height: 80%;
     width: 97%;
     margin-left: auto;
@@ -259,6 +275,75 @@ option {
     margin-bottom: 1%;
     margin-top: 1.5%;
 
+    border-radius: 40px;
+    border: solid #925adb 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.all-chats {
+    width: 98%;
+    height: 98%;
+
+    display: flex;
+    flex-direction: column;
+
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.incomming-text {
+    height: auto;
+    width: fit-content;
+
+    font-size: 45px;
+
+    align-self: flex-start;
+
+    background-color: #4a19a3;
+
+    color:#e7d5ff;
+
+    border-radius: 20px;
+    border-top-left-radius: 0px;
+
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 6px;
+    padding-right: 8px;
+
+    margin-bottom: 3vh;
+}
+
+.outgoing-text {
+    height: auto;
+    width: fit-content;
+
+    font-size: 45px;
+
+    align-self: flex-end;
+
+    color: #e7d5ff;
+
+    background-color: #4a19a3;
+
+    border-radius: 20px;
+    border-top-right-radius: 0px;
+
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 6px;
+    padding-right: 8px;
+
+    margin-bottom: 3vh;
 }
 
 .sending-box-container {
@@ -276,15 +361,18 @@ option {
 }
 
 .typing-space {
-    background-color: pink;
+    background-color: #d1aeff;
     padding-bottom: 7%;
+
+    margin-left: 2%;
+    margin-right: 2%;
 
     font-size: 25px;
     
     height: 100%;
     width: 90%;
 
-    border: solid palevioletred 4px;
+    border: solid #925adb 4px;
     border-radius: 20px;
 
     overflow: hidden;
@@ -297,6 +385,21 @@ option {
     border-radius: 20px;
 
     font-size: clamp(10px, 2vw, 80px);
+
+    background-color: #a56bf1;
+    border: solid #5c437c 2px;
+}
+
+.end-message-button {
+    height: 100%;
+    width: 10%;
+
+    border-radius: 20px;
+
+    font-size: clamp(10px, 2vw, 80px);
+
+    background-color: rgb(244, 136, 136);
+    border: solid rgb(184, 103, 103) 2px;
 }
 
 .guy-box {
@@ -362,3 +465,4 @@ option {
 
     cursor: pointer;
 }
+

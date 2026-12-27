@@ -85,6 +85,14 @@
     </div>
 </template>
 
+<template id="incomming-text-template">
+    <div class="incomming-text"></div>
+</template>
+
+<template id="outgoing-text-template">
+    <div class="outgoing-text"></div>
+</template>
+
 <html lang="en">
 
     <head>
@@ -101,7 +109,8 @@
 
         <div class="container">
             <div class="mainTop">
-
+                <p id="Nameplate">Name placeholder</p>
+                <p id="ChattingWith">You are chatting with... no one?</p>
             </div>
 
             <div class="container2">
@@ -111,18 +120,23 @@
                 </div>
                 <div class="mainBottom">
                     <div class="text-space">
-                        
+                        <div class="all-chats">
+                            
+                        </div>
                     </div>
                     <div class="sending-box-container">
-                        <textarea maxlength="500" class="typing-space"></textarea>
+                        <button class="end-message-button" id="end-chat-button">quit chat</button>
+
+                        <textarea maxlength="500" class="typing-space" id="typing-space"></textarea>
                         
-                        <button class="send-message-button">send</button>
+                        <button class="send-message-button" id="send-message-button">send</button>
                     </div>
                 </div>
             </div>
         </div>
-        
-        <script type="module" src="main.js"></script>
+
+        <script type="module" src="js/requestFunctions.js"></script>
+        <script type="module" src="js/main.js"></script>
     </body>
 
 </html>
