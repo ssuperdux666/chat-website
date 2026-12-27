@@ -21,9 +21,11 @@ const appCheck = initializeAppCheck(app, {
 });
 
 
+console.log("Starting App Check test...");
+
 getToken(appCheck, true)
   .then(result => {
-    console.log("App Check token received:", result.token);
+    console.log("App Check token received!");
   })
   .catch(error => {
     console.error("App Check token error:", error);
