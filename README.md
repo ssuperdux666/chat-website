@@ -1,4 +1,5 @@
 Over de veiligheid van mijn website:
+ik gebruik appcheck wat niet leuk was om op te stellen maar als het goed is beschermt het tegen mensen die unverified requests maken
 
 Vragen die ik moest doen in de readme:
 1. ik heb oprecht geen flauw idee
