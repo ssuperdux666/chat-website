@@ -1,5 +1,9 @@
 Over de veiligheid van mijn website:
-ik gebruik appcheck wat niet leuk was om op te stellen maar als het goed is beschermt het tegen mensen die unverified requests maken
+ik gebruik appcheck wat niet leuk was om op te zetten maar als het goed is beschermt het tegen mensen die unverified requests maken dus mijn website heeft een speciale key en die key heb je nodig om een request te sturen anders denied firebase die request dus een untrusted source mag niet requests sturen
+
+Their usename must be remembered between visits:
+Ik wil mijn website juist maken dat er niks zoals een account is of iets ik wou gewoon je vult je naam in en dan kan je appen met andere mensen dat is het
+als ik het wel zou willen dat mensen hun data opgeslagen word kan ik "Anonymous" sign up toevoegen aan mijn firebase wat er voor zorgt dat mensen hun data wordt opgeslagen onder een soort token dat wordt onthouden voor bijv. 30 dagen maar voor mijn website wil ik dit niet
 
 Vragen die ik moest doen in de readme:
 1. ik heb oprecht geen flauw idee
