@@ -1,3 +1,5 @@
+alert("IT RUNS")
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
 import {getDatabase, ref, onDisconnect, onValue} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js";
 import { remove } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js";
